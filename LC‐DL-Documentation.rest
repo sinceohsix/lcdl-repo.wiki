@@ -1,0 +1,12 @@
+LC-DL Documentation
+#####################
+  
+**Welcome to the official LC-DL Documentation**.  
+This guide will help you around using LC-DL to download apps and also has full, in-depth documentation and tutorials for publishers to make their apps downloadable.  
+  
+**If you are new to LC-DL**, it is recommended you read the **Getting Started** page. It shows you how to download apps and add repositories in great detail.  
+  
+**ℹ️ Note**  
+This goes without saying but LC-DL is for use **with LiveContainer**! You must already have some knowledge of sideloading and have LiveContainer installed.
+  
+**If you want to start hosting a repository or make your app downloadable with LC-DL**, please read about **How LC-DL Works**, it contains very important information about how to setup your files properly for distribution. After that you can then continue to either **Hosting your own apps** or **Creating a repository**. See templates and examples in **Templates**.  
